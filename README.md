@@ -1,0 +1,2 @@
+# analisis_de_embudo_y_retencion_para_mercadolibre
+Análisis de embudo y retención para MercadoLibre
